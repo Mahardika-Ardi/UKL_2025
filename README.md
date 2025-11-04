@@ -228,24 +228,26 @@ Program ini bertujuan untuk memudahkan pencatatan dan analisis kehadiran penggun
 
 ## 📁 Struktur Folder Proyek
 
+```plaintext
 attendance-api/
 │
 ├── prisma/
-│ └── schema.prisma
+│   └── schema.prisma
 │
 ├── src/
-│ ├── controllers/
-│ │ ├── userController.js
-│ │ └── attendanceController.js
-│ ├── routes/
-│ │ ├── userRoute.js
-│ │ └── attendanceRoute.js
-│ └── index.js
+│   ├── controllers/
+│   │   ├── userController.js
+│   │   └── attendanceController.js
+│   ├── routes/
+│   │   ├── userRoute.js
+│   │   └── attendanceRoute.js
+│   └── index.js
 │
 ├── .env
 ├── package.json
 ├── README.md
 └── node_modules/
+```
 
 ---
 
